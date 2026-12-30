@@ -1,7 +1,9 @@
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Serialize, Deserialize)]
-pub enum ServerMethod {}
+pub enum ServerMethod {
+    Join,
+}
 
 #[derive(Debug, Serialize, Deserialize)]
 pub enum ClientMethod {}
